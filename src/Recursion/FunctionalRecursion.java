@@ -1,6 +1,7 @@
 package Recursion;
 
 public class FunctionalRecursion {
+
     public static void main(String[] args) {
        int ans= methodName(3);
         System.out.println(ans);
